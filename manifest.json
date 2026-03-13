@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Mobile.bg Global Price Sort",
+  "version": "1.0.0",
+  "description": "Fetch all Mobile.bg listings and sort them globally by EUR price.",
+  "host_permissions": [
+    "https://api.mobile.bg/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mobile.bg/*",
+        "https://www.mobile.bg/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
